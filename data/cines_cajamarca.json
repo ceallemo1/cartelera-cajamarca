@@ -2,8 +2,8 @@
   "ciudad": "cajamarca",
   "titulo": "Cines en Cajamarca",
   "fuente": "https://www.carteleracine.pe/cartelera/cajamarca-c252",
-  "actualizado": "2026-11-28 14:55",
-  "fecha_objetivo": "2026-11-28",
+  "actualizado": "2026-11-29 15:24",
+  "fecha_objetivo": "2026-11-29",
   "peliculas": [
     {
       "titulo": "La Nueva Focker",
@@ -71,7 +71,7 @@
       "duracion": "105 minutos",
       "clasificacion": "12 Años",
       "director": "John Hamburg",
-      "actores": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Owen Wilson, Blythe Danner",
+      "actores": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Teri Polo, Beanie Feldstein",
       "estreno": "",
       "ficha": "https://www.carteleracine.pe/cajamarca/la-nueva-focker-12381_252",
       "trailer_url": "https://youtu.be/hdO981PbkCY",
@@ -80,8 +80,8 @@
       "tmdb": {
         "tmdb_id": 1400336,
         "titulo_tmdb": "Ahora los suegros son ellos",
-        "voto": 6.8,
-        "votos": 38,
+        "voto": 7.1,
+        "votos": 51,
         "url_tmdb": "https://www.themoviedb.org/movie/1400336",
         "imdb_id": "tt34966140",
         "url_imdb": "https://www.imdb.com/title/tt34966140/",
@@ -105,12 +105,12 @@
             "personaje": "Henry Focker"
           },
           {
-            "nombre": "Owen Wilson",
-            "personaje": "Kevin Rawley"
+            "nombre": "Teri Polo",
+            "personaje": "Pam Byrnes-Focker"
           },
           {
-            "nombre": "Blythe Danner",
-            "personaje": "Dina Byrnes"
+            "nombre": "Beanie Feldstein",
+            "personaje": "Samantha Focker"
           }
         ],
         "generos": [
@@ -223,8 +223,8 @@
       "tmdb": {
         "tmdb_id": 1538497,
         "titulo_tmdb": "Hechizo: Bienvenidos a Hexe",
-        "voto": 6.2,
-        "votos": 42,
+        "voto": 6.3,
+        "votos": 59,
         "url_tmdb": "https://www.themoviedb.org/movie/1538497",
         "imdb_id": "tt38077943",
         "url_imdb": "https://www.imdb.com/title/tt38077943/",
@@ -477,7 +477,7 @@
       "duracion": "150 minutos",
       "clasificacion": "12 Años",
       "director": "Francis Lawrence",
-      "actores": "Joseph Zada, Ralph Fiennes, Jesse Plemons, Glenn Close, Mckenna Grace, Whitney Peak",
+      "actores": "Joseph Zada, Mckenna Grace, Jesse Plemons, Ralph Fiennes, Glenn Close, Whitney Peak",
       "estreno": "",
       "ficha": "https://www.carteleracine.pe/cajamarca/los-juegos-del-hambre-amanecer-en-la-cosecha-12283_252",
       "trailer_url": "https://www.youtube.com/watch?v=pZQ4KJiW6VI",
@@ -487,7 +487,7 @@
         "tmdb_id": 1300968,
         "titulo_tmdb": "Los juegos del hambre: Amanecer en la cosecha",
         "voto": 7.7,
-        "votos": 421,
+        "votos": 458,
         "url_tmdb": "https://www.themoviedb.org/movie/1300968",
         "imdb_id": "tt32558705",
         "url_imdb": "https://www.imdb.com/title/tt32558705/",
@@ -499,20 +499,20 @@
             "personaje": "Haymitch Abernathy"
           },
           {
-            "nombre": "Ralph Fiennes",
-            "personaje": "President Snow"
+            "nombre": "Mckenna Grace",
+            "personaje": "Maysilee Donner / Merrilee Donner"
           },
           {
             "nombre": "Jesse Plemons",
             "personaje": "Plutarch Heavensbee"
           },
           {
-            "nombre": "Glenn Close",
-            "personaje": "Drusilla Sickle"
+            "nombre": "Ralph Fiennes",
+            "personaje": "President Snow"
           },
           {
-            "nombre": "Mckenna Grace",
-            "personaje": "Maysilee Donner / Merrilee Donner"
+            "nombre": "Glenn Close",
+            "personaje": "Drusilla Sickle"
           },
           {
             "nombre": "Whitney Peak",
@@ -594,8 +594,8 @@
       "tmdb": {
         "tmdb_id": 1286656,
         "titulo_tmdb": "Yo soy Rocky",
-        "voto": 8.3,
-        "votos": 91,
+        "voto": 8.4,
+        "votos": 98,
         "url_tmdb": "https://www.themoviedb.org/movie/1286656",
         "imdb_id": "tt11995650",
         "url_imdb": "https://www.imdb.com/title/tt11995650/",
@@ -905,7 +905,7 @@
         "tmdb_id": 1567605,
         "titulo_tmdb": "Scrooge y los fantasmas de la Navidad",
         "voto": 7.5,
-        "votos": 207,
+        "votos": 224,
         "url_tmdb": "https://www.themoviedb.org/movie/1567605",
         "imdb_id": "tt38773219",
         "url_imdb": "https://www.imdb.com/title/tt38773219/",
