@@ -2,8 +2,8 @@
   "ciudad": "cajamarca",
   "titulo": "Cines en Cajamarca",
   "fuente": "https://www.carteleracine.pe/cartelera/cajamarca-c252",
-  "actualizado": "2026-12-03 09:59",
-  "fecha_objetivo": "2026-12-03",
+  "actualizado": "2026-12-04 03:55",
+  "fecha_objetivo": "2026-12-04",
   "peliculas": [
     {
       "titulo": "Noche Sin Paz 2",
@@ -62,8 +62,8 @@
       "tmdb": {
         "tmdb_id": 1078446,
         "titulo_tmdb": "Noche de paz 2",
-        "voto": 6.8,
-        "votos": 10,
+        "voto": 6.6,
+        "votos": 16,
         "url_tmdb": "https://www.themoviedb.org/movie/1078446",
         "imdb_id": "tt32432428",
         "url_imdb": "https://www.imdb.com/title/tt32432428/",
@@ -88,7 +88,7 @@
           },
           {
             "nombre": "Joe Pantoliano",
-            "personaje": ""
+            "personaje": "Hartman"
           },
           {
             "nombre": "Maxwell Jacob Friedman",
@@ -335,8 +335,8 @@
       "tmdb": {
         "tmdb_id": 1300968,
         "titulo_tmdb": "Los juegos del hambre: Amanecer en la cosecha",
-        "voto": 7.6,
-        "votos": 539,
+        "voto": 7.7,
+        "votos": 557,
         "url_tmdb": "https://www.themoviedb.org/movie/1300968",
         "imdb_id": "tt32558705",
         "url_imdb": "https://www.imdb.com/title/tt32558705/",
@@ -425,7 +425,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7300,
+        "votos": 7322,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -538,7 +538,7 @@
         "tmdb_id": 1538497,
         "titulo_tmdb": "Hechizo: Bienvenidos a Hexe",
         "voto": 6.5,
-        "votos": 82,
+        "votos": 86,
         "url_tmdb": "https://www.themoviedb.org/movie/1538497",
         "imdb_id": "tt38077943",
         "url_imdb": "https://www.imdb.com/title/tt38077943/",
@@ -707,7 +707,7 @@
         "tmdb_id": 1400336,
         "titulo_tmdb": "Ahora los suegros son ellos",
         "voto": 7.2,
-        "votos": 81,
+        "votos": 85,
         "url_tmdb": "https://www.themoviedb.org/movie/1400336",
         "imdb_id": "tt34966140",
         "url_imdb": "https://www.imdb.com/title/tt34966140/",
@@ -800,7 +800,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7299,
+        "votos": 7322,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -890,7 +890,7 @@
         "tmdb_id": 1286656,
         "titulo_tmdb": "Yo soy Rocky",
         "voto": 8.3,
-        "votos": 116,
+        "votos": 118,
         "url_tmdb": "https://www.themoviedb.org/movie/1286656",
         "imdb_id": "tt11995650",
         "url_imdb": "https://www.imdb.com/title/tt11995650/",
