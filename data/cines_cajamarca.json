@@ -2,29 +2,13 @@
   "ciudad": "cajamarca",
   "titulo": "Cines en Cajamarca",
   "fuente": "https://www.carteleracine.pe/cartelera/cajamarca-c252",
-  "actualizado": "2026-12-05 15:20",
-  "fecha_objetivo": "2026-12-05",
+  "actualizado": "2026-12-06 15:21",
+  "fecha_objetivo": "2026-12-06",
   "peliculas": [
     {
       "titulo": "Noche Sin Paz 2",
       "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
       "cines": [
-        {
-          "cine": "Movie Time Cajamarca",
-          "cine_slug": "movietime-cajamarca-cajamarca-s448",
-          "direccion": "Av. Vía Evitamiento Norte S/N Urb Horacio Zevallos",
-          "formatos": [
-            {
-              "formato": "Doblada",
-              "horarios": [
-                "16:20"
-              ]
-            }
-          ],
-          "horarios": [
-            "16:20"
-          ]
-        },
         {
           "cine": "CinePlanet Cajamarca Real Plaza",
           "cine_slug": "cp-cajamarca",
@@ -36,15 +20,11 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "14:10",
-                "19:10",
                 "21:30"
               ]
             }
           ],
           "horarios": [
-            "14:10",
-            "19:10",
             "21:30"
           ]
         },
@@ -84,8 +64,8 @@
       "tmdb": {
         "tmdb_id": 1078446,
         "titulo_tmdb": "Noche de paz 2",
-        "voto": 7.1,
-        "votos": 27,
+        "voto": 7.0,
+        "votos": 46,
         "url_tmdb": "https://www.themoviedb.org/movie/1078446",
         "imdb_id": "tt32432428",
         "url_imdb": "https://www.imdb.com/title/tt32432428/",
@@ -147,12 +127,12 @@
             {
               "formato": "",
               "horarios": [
-                "18:00"
+                "18:40"
               ]
             }
           ],
           "horarios": [
-            "18:00"
+            "18:40"
           ]
         },
         {
@@ -166,13 +146,11 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "15:20",
                 "20:00"
               ]
             }
           ],
           "horarios": [
-            "15:20",
             "20:00"
           ]
         },
@@ -275,12 +253,14 @@
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
                 "17:40",
+                "19:10",
                 "22:20"
               ]
             }
           ],
           "horarios": [
             "17:40",
+            "19:10",
             "22:20"
           ]
         },
@@ -314,8 +294,8 @@
       "tmdb": {
         "tmdb_id": 1400336,
         "titulo_tmdb": "Ahora los suegros son ellos",
-        "voto": 7.1,
-        "votos": 96,
+        "voto": 7.0,
+        "votos": 110,
         "url_tmdb": "https://www.themoviedb.org/movie/1400336",
         "imdb_id": "tt34966140",
         "url_imdb": "https://www.imdb.com/title/tt34966140/",
@@ -396,7 +376,6 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "15:40",
                 "18:50",
                 "21:00",
                 "22:00"
@@ -404,7 +383,6 @@
             }
           ],
           "horarios": [
-            "15:40",
             "18:50",
             "21:00",
             "22:00"
@@ -444,8 +422,8 @@
       "tmdb": {
         "tmdb_id": 1300968,
         "titulo_tmdb": "Los juegos del hambre: Amanecer en la cosecha",
-        "voto": 7.7,
-        "votos": 573,
+        "voto": 7.6,
+        "votos": 613,
         "url_tmdb": "https://www.themoviedb.org/movie/1300968",
         "imdb_id": "tt32558705",
         "url_imdb": "https://www.imdb.com/title/tt32558705/",
@@ -510,14 +488,14 @@
               "formato": "Doblada",
               "horarios": [
                 "18:30",
-                "20:05",
+                "20:25",
                 "21:25"
               ]
             }
           ],
           "horarios": [
             "18:30",
-            "20:05",
+            "20:25",
             "21:25"
           ]
         },
@@ -554,7 +532,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7355,
+        "votos": 7392,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -617,14 +595,12 @@
             {
               "formato": "Doblada",
               "horarios": [
-                "15:00",
                 "17:05",
                 "19:10"
               ]
             }
           ],
           "horarios": [
-            "15:00",
             "17:05",
             "19:10"
           ]
@@ -640,15 +616,11 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "14:00",
-                "16:20",
                 "18:40"
               ]
             }
           ],
           "horarios": [
-            "14:00",
-            "16:20",
             "18:40"
           ]
         },
@@ -687,7 +659,7 @@
         "tmdb_id": 1538497,
         "titulo_tmdb": "Hechizo: Bienvenidos a Hexe",
         "voto": 6.5,
-        "votos": 91,
+        "votos": 96,
         "url_tmdb": "https://www.themoviedb.org/movie/1538497",
         "imdb_id": "tt38077943",
         "url_imdb": "https://www.imdb.com/title/tt38077943/",
@@ -753,12 +725,12 @@
             {
               "formato": "",
               "horarios": [
-                "16:15"
+                "17:15"
               ]
             }
           ],
           "horarios": [
-            "16:15"
+            "17:15"
           ]
         },
         {
@@ -859,16 +831,14 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "16:10",
-                "19:20",
-                "22:30"
+                "18:00",
+                "21:10"
               ]
             }
           ],
           "horarios": [
-            "16:10",
-            "19:20",
-            "22:30"
+            "18:00",
+            "21:10"
           ]
         }
       ],
@@ -876,7 +846,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7355,
+        "votos": 7392,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -925,96 +895,6 @@
         ],
         "idioma": "Inglés",
         "titulo_original": "Spider-Man: Brand New Day"
-      }
-    },
-    {
-      "titulo": "Yo Soy Rocky",
-      "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
-      "genero": "Drama",
-      "clasificacion": "+14",
-      "duracion": "128 min",
-      "director": "Peter Farrelly",
-      "actores": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass, Tracy Letts",
-      "estreno": "",
-      "sinopsis": "Un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa.",
-      "puntaje": "",
-      "ficha": "",
-      "trailer_url": "https://www.youtube.com/watch?v=KKquTgKlXJY&t=1s",
-      "fuente_peli": "Cineplanet",
-      "cines": [
-        {
-          "cine": "CinePlanet Cajamarca Real Plaza",
-          "cine_slug": "cp-cajamarca",
-          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
-          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "fuente_cine": "Cineplanet",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "16:30"
-              ]
-            }
-          ],
-          "horarios": [
-            "16:30"
-          ]
-        }
-      ],
-      "tmdb": {
-        "tmdb_id": 1286656,
-        "titulo_tmdb": "Yo soy Rocky",
-        "voto": 8.3,
-        "votos": 119,
-        "url_tmdb": "https://www.themoviedb.org/movie/1286656",
-        "imdb_id": "tt11995650",
-        "url_imdb": "https://www.imdb.com/title/tt11995650/",
-        "poster_tmdb": "https://image.tmdb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
-        "director": "Peter Farrelly",
-        "reparto": [
-          {
-            "nombre": "Anthony Ippolito",
-            "personaje": "Sylvester Stallone"
-          },
-          {
-            "nombre": "AnnaSophia Robb",
-            "personaje": "Sasha Czack"
-          },
-          {
-            "nombre": "P.J. Byrne",
-            "personaje": "Irwin Winkler"
-          },
-          {
-            "nombre": "Toby Kebbell",
-            "personaje": "Robert Chartoff"
-          },
-          {
-            "nombre": "Jay Duplass",
-            "personaje": "John Avildsen"
-          },
-          {
-            "nombre": "Tracy Letts",
-            "personaje": "Sandy Maddox"
-          }
-        ],
-        "generos": [
-          "Drama",
-          "Historia"
-        ],
-        "trailer": {
-          "url": "https://www.youtube.com/watch?v=JtkPJREm_9o",
-          "embed_id": "JtkPJREm_9o"
-        },
-        "sinopsis_tmdb": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-        "estreno": "6 nov 2026",
-        "duracion_min": 128,
-        "paises": [
-          "Estados Unidos",
-          "Australia"
-        ],
-        "idioma": "Inglés",
-        "titulo_original": "I Play Rocky"
       }
     },
     {
@@ -1171,8 +1051,8 @@
       "tmdb": {
         "tmdb_id": 1500890,
         "titulo_tmdb": "Lockbox",
-        "voto": 6.3,
-        "votos": 29,
+        "voto": 6.2,
+        "votos": 30,
         "url_tmdb": "https://www.themoviedb.org/movie/1500890",
         "imdb_id": "tt37369064",
         "url_imdb": "https://www.imdb.com/title/tt37369064/",
@@ -1258,7 +1138,7 @@
         "tmdb_id": 1427833,
         "titulo_tmdb": "Ratones al ataque: Operación Navidad",
         "voto": 6.9,
-        "votos": 27,
+        "votos": 28,
         "url_tmdb": "https://www.themoviedb.org/movie/1427833",
         "imdb_id": "tt35727399",
         "url_imdb": "https://www.imdb.com/title/tt35727399/",
@@ -1314,23 +1194,6 @@
       "direccion": "Av. Vía Evitamiento Norte S/N Urb Horacio Zevallos",
       "peliculas": [
         {
-          "titulo": "Noche Sin Paz 2",
-          "poster": "",
-          "genero": "Acción",
-          "clasificacion": "12 Años",
-          "formatos": [
-            {
-              "formato": "Doblada",
-              "horarios": [
-                "16:20"
-              ]
-            }
-          ],
-          "horarios": [
-            "16:20"
-          ]
-        },
-        {
           "titulo": "Olaya",
           "poster": "https://cdn.carteleracine.pe/cine/2026/11/olaya-48172-1.jpg",
           "genero": "Drama",
@@ -1339,12 +1202,12 @@
             {
               "formato": "",
               "horarios": [
-                "18:00"
+                "18:40"
               ]
             }
           ],
           "horarios": [
-            "18:00"
+            "18:40"
           ]
         },
         {
@@ -1374,14 +1237,14 @@
               "formato": "Doblada",
               "horarios": [
                 "18:30",
-                "20:05",
+                "20:25",
                 "21:25"
               ]
             }
           ],
           "horarios": [
             "18:30",
-            "20:05",
+            "20:25",
             "21:25"
           ]
         },
@@ -1394,14 +1257,12 @@
             {
               "formato": "Doblada",
               "horarios": [
-                "15:00",
                 "17:05",
                 "19:10"
               ]
             }
           ],
           "horarios": [
-            "15:00",
             "17:05",
             "19:10"
           ]
@@ -1415,12 +1276,12 @@
             {
               "formato": "",
               "horarios": [
-                "16:15"
+                "17:15"
               ]
             }
           ],
           "horarios": [
-            "16:15"
+            "17:15"
           ]
         }
       ],
@@ -1443,15 +1304,11 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "14:00",
-                "16:20",
                 "18:40"
               ]
             }
           ],
           "horarios": [
-            "14:00",
-            "16:20",
             "18:40"
           ]
         },
@@ -1465,12 +1322,14 @@
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
                 "17:40",
+                "19:10",
                 "22:20"
               ]
             }
           ],
           "horarios": [
             "17:40",
+            "19:10",
             "22:20"
           ]
         },
@@ -1483,7 +1342,6 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "15:40",
                 "18:50",
                 "21:00",
                 "22:00"
@@ -1491,7 +1349,6 @@
             }
           ],
           "horarios": [
-            "15:40",
             "18:50",
             "21:00",
             "22:00"
@@ -1506,15 +1363,11 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "14:10",
-                "19:10",
                 "21:30"
               ]
             }
           ],
           "horarios": [
-            "14:10",
-            "19:10",
             "21:30"
           ]
         },
@@ -1527,13 +1380,11 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "15:20",
                 "20:00"
               ]
             }
           ],
           "horarios": [
-            "15:20",
             "20:00"
           ]
         },
@@ -1546,33 +1397,14 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "16:10",
-                "19:20",
-                "22:30"
+                "18:00",
+                "21:10"
               ]
             }
           ],
           "horarios": [
-            "16:10",
-            "19:20",
-            "22:30"
-          ]
-        },
-        {
-          "titulo": "Yo Soy Rocky",
-          "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
-          "genero": "Drama",
-          "clasificacion": "+14",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "16:30"
-              ]
-            }
-          ],
-          "horarios": [
-            "16:30"
+            "18:00",
+            "21:10"
           ]
         }
       ],
