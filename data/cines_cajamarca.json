@@ -2,8 +2,8 @@
   "ciudad": "cajamarca",
   "titulo": "Cines en Cajamarca",
   "fuente": "https://www.carteleracine.pe/cartelera/cajamarca-c252",
-  "actualizado": "2026-12-07 21:21",
-  "fecha_objetivo": "2026-12-07",
+  "actualizado": "2026-12-08 18:28",
+  "fecha_objetivo": "2026-12-08",
   "peliculas": [
     {
       "titulo": "Noche Sin Paz 2",
@@ -36,11 +36,13 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "19:10",
                 "21:30"
               ]
             }
           ],
           "horarios": [
+            "19:10",
             "21:30"
           ]
         },
@@ -81,7 +83,7 @@
         "tmdb_id": 1078446,
         "titulo_tmdb": "Noche de paz 2",
         "voto": 6.7,
-        "votos": 50,
+        "votos": 55,
         "url_tmdb": "https://www.themoviedb.org/movie/1078446",
         "imdb_id": "tt32432428",
         "url_imdb": "https://www.imdb.com/title/tt32432428/",
@@ -143,12 +145,12 @@
             {
               "formato": "",
               "horarios": [
-                "20:00"
+                "18:00"
               ]
             }
           ],
           "horarios": [
-            "20:00"
+            "18:00"
           ]
         },
         {
@@ -268,11 +270,13 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "17:40",
                 "22:20"
               ]
             }
           ],
           "horarios": [
+            "17:40",
             "22:20"
           ]
         },
@@ -306,8 +310,8 @@
       "tmdb": {
         "tmdb_id": 1400336,
         "titulo_tmdb": "Ahora los suegros son ellos",
-        "voto": 6.9,
-        "votos": 120,
+        "voto": 7.0,
+        "votos": 125,
         "url_tmdb": "https://www.themoviedb.org/movie/1400336",
         "imdb_id": "tt34966140",
         "url_imdb": "https://www.imdb.com/title/tt34966140/",
@@ -388,13 +392,15 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "20:30",
+                "18:50",
+                "21:00",
                 "22:00"
               ]
             }
           ],
           "horarios": [
-            "20:30",
+            "18:50",
+            "21:00",
             "22:00"
           ]
         },
@@ -433,7 +439,7 @@
         "tmdb_id": 1300968,
         "titulo_tmdb": "Los juegos del hambre: Amanecer en la cosecha",
         "voto": 7.6,
-        "votos": 629,
+        "votos": 644,
         "url_tmdb": "https://www.themoviedb.org/movie/1300968",
         "imdb_id": "tt32558705",
         "url_imdb": "https://www.imdb.com/title/tt32558705/",
@@ -542,7 +548,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7421,
+        "votos": 7455,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -618,6 +624,25 @@
           ]
         },
         {
+          "cine": "CinePlanet Cajamarca Real Plaza",
+          "cine_slug": "cp-cajamarca",
+          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
+          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
+          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
+          "fuente_cine": "Cineplanet",
+          "formatos": [
+            {
+              "formato": "2D REGULAR DOBLADA",
+              "horarios": [
+                "18:40"
+              ]
+            }
+          ],
+          "horarios": [
+            "18:40"
+          ]
+        },
+        {
           "cine": "Cinerama Cajamarca MegaPlaza",
           "cine_slug": "cinerama-cajamarca-megaplaza",
           "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
@@ -645,14 +670,14 @@
       "actores": "Tracey Ullman, Walton Goggins, Hailee Steinfeld, Alan Tudyk & Jodie Foster.",
       "estreno": "",
       "ficha": "https://www.carteleracine.pe/cajamarca/hechizo-bienvenidos-a-hexe-12389_252",
-      "trailer_url": "https://www.youtube.com/results?search_query=Hechizo%3A%20Bienvenidos%20A%20Hexe%20trailer%20espanol",
-      "sinopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "trailer_url": "https://youtu.be/9NpBMpYzZaw",
+      "sinopsis": "Billie descubre habilidades mágicas secretas que, una vez develadas, la conducen fuera de los suburbios y hacia un reino mágico llamado Hexe, donde es recibida por Ms. Quill y Elias Quill A lo largo de su asombroso viaje, Billie descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "puntaje": "",
       "tmdb": {
         "tmdb_id": 1538497,
         "titulo_tmdb": "Hechizo: Bienvenidos a Hexe",
-        "voto": 6.5,
-        "votos": 96,
+        "voto": 6.4,
+        "votos": 104,
         "url_tmdb": "https://www.themoviedb.org/movie/1538497",
         "imdb_id": "tt38077943",
         "url_imdb": "https://www.imdb.com/title/tt38077943/",
@@ -824,11 +849,13 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "19:20",
                 "22:30"
               ]
             }
           ],
           "horarios": [
+            "19:20",
             "22:30"
           ]
         }
@@ -837,7 +864,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7421,
+        "votos": 7455,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -1210,12 +1237,12 @@
             {
               "formato": "",
               "horarios": [
-                "20:00"
+                "18:00"
               ]
             }
           ],
           "horarios": [
-            "20:00"
+            "18:00"
           ]
         },
         {
@@ -1306,6 +1333,23 @@
       "fuente_cine": "Cineplanet",
       "peliculas": [
         {
+          "titulo": "Hechizo: Bienvenidos A Hexe",
+          "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
+          "genero": "Animación",
+          "clasificacion": "APT",
+          "formatos": [
+            {
+              "formato": "2D REGULAR DOBLADA",
+              "horarios": [
+                "18:40"
+              ]
+            }
+          ],
+          "horarios": [
+            "18:40"
+          ]
+        },
+        {
           "titulo": "La Nueva Focker",
           "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
           "genero": "Comedia",
@@ -1314,11 +1358,13 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "17:40",
                 "22:20"
               ]
             }
           ],
           "horarios": [
+            "17:40",
             "22:20"
           ]
         },
@@ -1331,13 +1377,15 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "20:30",
+                "18:50",
+                "21:00",
                 "22:00"
               ]
             }
           ],
           "horarios": [
-            "20:30",
+            "18:50",
+            "21:00",
             "22:00"
           ]
         },
@@ -1350,11 +1398,13 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "19:10",
                 "21:30"
               ]
             }
           ],
           "horarios": [
+            "19:10",
             "21:30"
           ]
         },
@@ -1384,11 +1434,13 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "19:20",
                 "22:30"
               ]
             }
           ],
           "horarios": [
+            "19:20",
             "22:30"
           ]
         }
