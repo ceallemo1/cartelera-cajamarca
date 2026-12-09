@@ -2,8 +2,8 @@
   "ciudad": "cajamarca",
   "titulo": "Cines en Cajamarca",
   "fuente": "https://www.carteleracine.pe/cartelera/cajamarca-c252",
-  "actualizado": "2026-12-08 18:28",
-  "fecha_objetivo": "2026-12-08",
+  "actualizado": "2026-12-09 07:38",
+  "fecha_objetivo": "2026-12-09",
   "peliculas": [
     {
       "titulo": "Noche Sin Paz 2",
@@ -36,36 +36,16 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "14:10",
                 "19:10",
                 "21:30"
               ]
             }
           ],
           "horarios": [
+            "14:10",
             "19:10",
             "21:30"
-          ]
-        },
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "16:15",
-                "18:15",
-                "20:15",
-                "22:15"
-              ]
-            }
-          ],
-          "horarios": [
-            "16:15",
-            "18:15",
-            "20:15",
-            "22:15"
           ]
         }
       ],
@@ -82,8 +62,8 @@
       "tmdb": {
         "tmdb_id": 1078446,
         "titulo_tmdb": "Noche de paz 2",
-        "voto": 6.7,
-        "votos": 55,
+        "voto": 6.8,
+        "votos": 59,
         "url_tmdb": "https://www.themoviedb.org/movie/1078446",
         "imdb_id": "tt32432428",
         "url_imdb": "https://www.imdb.com/title/tt32432428/",
@@ -164,29 +144,13 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "15:20",
                 "20:00"
               ]
             }
           ],
           "horarios": [
-            "20:00"
-          ]
-        },
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "18:00",
-                "20:00"
-              ]
-            }
-          ],
-          "horarios": [
-            "18:00",
+            "15:20",
             "20:00"
           ]
         }
@@ -256,112 +220,6 @@
       }
     },
     {
-      "titulo": "La Nueva Focker",
-      "poster": "https://cdn.carteleracine.pe/cine/2026/11/la-nueva-focker-48095-0.webp",
-      "cines": [
-        {
-          "cine": "CinePlanet Cajamarca Real Plaza",
-          "cine_slug": "cp-cajamarca",
-          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
-          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "fuente_cine": "Cineplanet",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "17:40",
-                "22:20"
-              ]
-            }
-          ],
-          "horarios": [
-            "17:40",
-            "22:20"
-          ]
-        },
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "18:20"
-              ]
-            }
-          ],
-          "horarios": [
-            "18:20"
-          ]
-        }
-      ],
-      "genero": "Comedia",
-      "duracion": "105 minutos",
-      "clasificacion": "12 Años",
-      "director": "John Hamburg",
-      "actores": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Teri Polo, Beanie Feldstein",
-      "estreno": "",
-      "ficha": "https://www.carteleracine.pe/cajamarca/la-nueva-focker-12381_252",
-      "trailer_url": "https://youtu.be/hdO981PbkCY",
-      "sinopsis": "El círculo de confianza acaba de crecer. El ícono de la comedia y ganador del Emmy Ben Stiller y el dos veces ganador del Oscar (r) Robert De Niro se reúnen, junto a la ganadora del Grammy y nominada al Oscar (r) Ariana Grande, en un nuevo capítulo de la exitosa franquicia de Los Fockers.",
-      "puntaje": "",
-      "tmdb": {
-        "tmdb_id": 1400336,
-        "titulo_tmdb": "Ahora los suegros son ellos",
-        "voto": 7.0,
-        "votos": 125,
-        "url_tmdb": "https://www.themoviedb.org/movie/1400336",
-        "imdb_id": "tt34966140",
-        "url_imdb": "https://www.imdb.com/title/tt34966140/",
-        "poster_tmdb": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-        "director": "John Hamburg",
-        "reparto": [
-          {
-            "nombre": "Ben Stiller",
-            "personaje": "Greg Focker"
-          },
-          {
-            "nombre": "Robert De Niro",
-            "personaje": "Jack Byrnes"
-          },
-          {
-            "nombre": "Ariana Grande",
-            "personaje": "Olivia Jones"
-          },
-          {
-            "nombre": "Skyler Gisondo",
-            "personaje": "Henry Focker"
-          },
-          {
-            "nombre": "Teri Polo",
-            "personaje": "Pam Byrnes-Focker"
-          },
-          {
-            "nombre": "Beanie Feldstein",
-            "personaje": "Samantha Focker"
-          }
-        ],
-        "generos": [
-          "Comedia",
-          "Romance"
-        ],
-        "trailer": {
-          "url": "https://www.youtube.com/watch?v=j0MROuSV-pA",
-          "embed_id": "j0MROuSV-pA"
-        },
-        "sinopsis_tmdb": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-        "estreno": "21 nov 2026",
-        "duracion_min": 105,
-        "paises": [
-          "Estados Unidos"
-        ],
-        "idioma": "Inglés",
-        "titulo_original": "Focker In-Law"
-      }
-    },
-    {
       "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "poster": "https://cdn.carteleracine.pe/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834-0.webp",
       "cines": [
@@ -392,6 +250,7 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "15:40",
                 "18:50",
                 "21:00",
                 "22:00"
@@ -399,29 +258,10 @@
             }
           ],
           "horarios": [
+            "15:40",
             "18:50",
             "21:00",
             "22:00"
-          ]
-        },
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "15:45",
-                "18:45",
-                "21:45"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:45",
-            "18:45",
-            "21:45"
           ]
         }
       ],
@@ -439,7 +279,7 @@
         "tmdb_id": 1300968,
         "titulo_tmdb": "Los juegos del hambre: Amanecer en la cosecha",
         "voto": 7.6,
-        "votos": 644,
+        "votos": 648,
         "url_tmdb": "https://www.themoviedb.org/movie/1300968",
         "imdb_id": "tt32558705",
         "url_imdb": "https://www.imdb.com/title/tt32558705/",
@@ -514,24 +354,6 @@
             "20:05",
             "21:25"
           ]
-        },
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "21:15",
-                "22:00"
-              ]
-            }
-          ],
-          "horarios": [
-            "21:15",
-            "22:00"
-          ]
         }
       ],
       "genero": "Ciencia Ficción",
@@ -548,7 +370,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7455,
+        "votos": 7468,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -634,32 +456,16 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "14:00",
+                "16:20",
                 "18:40"
               ]
             }
           ],
           "horarios": [
+            "14:00",
+            "16:20",
             "18:40"
-          ]
-        },
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "15:15",
-                "17:15",
-                "19:15"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:15",
-            "17:15",
-            "19:15"
           ]
         }
       ],
@@ -677,7 +483,7 @@
         "tmdb_id": 1538497,
         "titulo_tmdb": "Hechizo: Bienvenidos a Hexe",
         "voto": 6.4,
-        "votos": 104,
+        "votos": 105,
         "url_tmdb": "https://www.themoviedb.org/movie/1538497",
         "imdb_id": "tt38077943",
         "url_imdb": "https://www.imdb.com/title/tt38077943/",
@@ -750,24 +556,6 @@
           "horarios": [
             "16:15"
           ]
-        },
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "15:10",
-                "16:45"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:10",
-            "16:45"
-          ]
         }
       ],
       "genero": "Familiar",
@@ -824,6 +612,97 @@
       }
     },
     {
+      "titulo": "La Nueva Focker",
+      "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
+      "genero": "Comedia",
+      "clasificacion": "+14",
+      "duracion": "106 min",
+      "director": "John Hamburg",
+      "actores": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Teri Polo, Beanie Feldstein",
+      "estreno": "",
+      "sinopsis": "El círculo de confianza acaba de crecer. El ícono de la comedia y ganador del Emmy Ben Stiller y el dos veces ganador del Oscar (r) Robert De Niro se reúnen, junto a la ganadora del Grammy y nominada al Oscar (r) Ariana Grande, en un nuevo capítulo de la exitosa franquicia de Los Fockers.",
+      "puntaje": "",
+      "ficha": "",
+      "trailer_url": "https://youtu.be/hdO981PbkCY",
+      "fuente_peli": "Cineplanet",
+      "cines": [
+        {
+          "cine": "CinePlanet Cajamarca Real Plaza",
+          "cine_slug": "cp-cajamarca",
+          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
+          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
+          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
+          "fuente_cine": "Cineplanet",
+          "formatos": [
+            {
+              "formato": "2D REGULAR DOBLADA",
+              "horarios": [
+                "17:40",
+                "22:20"
+              ]
+            }
+          ],
+          "horarios": [
+            "17:40",
+            "22:20"
+          ]
+        }
+      ],
+      "tmdb": {
+        "tmdb_id": 1400336,
+        "titulo_tmdb": "Ahora los suegros son ellos",
+        "voto": 7.0,
+        "votos": 129,
+        "url_tmdb": "https://www.themoviedb.org/movie/1400336",
+        "imdb_id": "tt34966140",
+        "url_imdb": "https://www.imdb.com/title/tt34966140/",
+        "poster_tmdb": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+        "director": "John Hamburg",
+        "reparto": [
+          {
+            "nombre": "Ben Stiller",
+            "personaje": "Greg Focker"
+          },
+          {
+            "nombre": "Robert De Niro",
+            "personaje": "Jack Byrnes"
+          },
+          {
+            "nombre": "Ariana Grande",
+            "personaje": "Olivia Jones"
+          },
+          {
+            "nombre": "Skyler Gisondo",
+            "personaje": "Henry Focker"
+          },
+          {
+            "nombre": "Teri Polo",
+            "personaje": "Pam Byrnes-Focker"
+          },
+          {
+            "nombre": "Beanie Feldstein",
+            "personaje": "Samantha Focker"
+          }
+        ],
+        "generos": [
+          "Comedia",
+          "Romance"
+        ],
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=j0MROuSV-pA",
+          "embed_id": "j0MROuSV-pA"
+        },
+        "sinopsis_tmdb": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+        "estreno": "21 nov 2026",
+        "duracion_min": 105,
+        "paises": [
+          "Estados Unidos"
+        ],
+        "idioma": "Inglés",
+        "titulo_original": "Focker In-Law"
+      }
+    },
+    {
       "titulo": "Spider man Un nuevo nuevo dia",
       "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
       "genero": "Acción",
@@ -849,12 +728,14 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "16:10",
                 "19:20",
                 "22:30"
               ]
             }
           ],
           "horarios": [
+            "16:10",
             "19:20",
             "22:30"
           ]
@@ -864,7 +745,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7455,
+        "votos": 7468,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -916,292 +797,93 @@
       }
     },
     {
-      "titulo": "Avengers: Doomsday(preventa)",
-      "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/3d963823a9ed8dd4d81b637127f265bd.jpg",
-      "genero": "Accion",
-      "clasificacion": "Mayores de 14",
-      "duracion": "02:45",
-      "sinopsis": "Héroes Icónicos de Tres Universos Diferentes Se Encuentran en un Curso de Colisión Mortal y Enfrentan una Amenaza Existencial Como Nunca Antes Han Visto.",
-      "director": "Joe Russo, Anthony Russo",
-      "actores": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie",
+      "titulo": "Yo Soy Rocky",
+      "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
+      "genero": "Drama",
+      "clasificacion": "+14",
+      "duracion": "128 min",
+      "director": "Peter Farrelly",
+      "actores": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass, Tracy Letts",
       "estreno": "",
+      "sinopsis": "Un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa.",
       "puntaje": "",
       "ficha": "",
-      "trailer_url": "https://www.youtube.com/watch?v=Za9hdie_SPg",
-      "fuente_peli": "Cinerama",
+      "trailer_url": "https://www.youtube.com/watch?v=KKquTgKlXJY&t=1s",
+      "fuente_peli": "Cineplanet",
       "cines": [
         {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
+          "cine": "CinePlanet Cajamarca Real Plaza",
+          "cine_slug": "cp-cajamarca",
+          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
+          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
+          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
+          "fuente_cine": "Cineplanet",
           "formatos": [
             {
-              "formato": "",
+              "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "14:00",
-                "15:00",
-                "15:30",
-                "16:00",
-                "16:30",
-                "17:00",
-                "18:00",
-                "18:30",
-                "19:00",
-                "19:30",
-                "20:00",
-                "21:00",
-                "21:30",
-                "22:00",
-                "22:30",
-                "23:00"
-              ]
-            }
-          ],
-          "horarios": [
-            "14:00",
-            "15:00",
-            "15:30",
-            "16:00",
-            "16:30",
-            "17:00",
-            "18:00",
-            "18:30",
-            "19:00",
-            "19:30",
-            "20:00",
-            "21:00",
-            "21:30",
-            "22:00",
-            "22:30",
-            "23:00"
-          ]
-        }
-      ],
-      "tmdb": {
-        "tmdb_id": 1003596,
-        "titulo_tmdb": "Vengadores: Doomsday",
-        "voto": null,
-        "votos": 0,
-        "url_tmdb": "https://www.themoviedb.org/movie/1003596",
-        "imdb_id": "tt21357150",
-        "url_imdb": "https://www.imdb.com/title/tt21357150/",
-        "poster_tmdb": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-        "director": "Joe Russo, Anthony Russo",
-        "reparto": [
-          {
-            "nombre": "Robert Downey Jr.",
-            "personaje": "Victor von Doom  / Doctor Doom"
-          },
-          {
-            "nombre": "Chris Evans",
-            "personaje": "Steve Rogers"
-          },
-          {
-            "nombre": "Chris Hemsworth",
-            "personaje": "Thor"
-          },
-          {
-            "nombre": "Pedro Pascal",
-            "personaje": "Reed Richards / Mister Fantastic"
-          },
-          {
-            "nombre": "Paul Rudd",
-            "personaje": "Scott Lang / Ant-Man"
-          },
-          {
-            "nombre": "Anthony Mackie",
-            "personaje": "Sam Wilson / Captain America"
-          }
-        ],
-        "generos": [
-          "Ciencia ficción",
-          "Acción",
-          "Aventura"
-        ],
-        "trailer": {
-          "url": "https://www.youtube.com/watch?v=Za9hdie_SPg",
-          "embed_id": "Za9hdie_SPg"
-        },
-        "sinopsis_tmdb": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-        "estreno": "16 dic 2026",
-        "duracion_min": 165,
-        "paises": [
-          "Estados Unidos"
-        ],
-        "idioma": "Inglés",
-        "titulo_original": "Avengers: Doomsday"
-      }
-    },
-    {
-      "titulo": "La Caja del Demonio",
-      "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/lockbox-968200291-large.jpg",
-      "genero": "Terror",
-      "clasificacion": "Mayores de 14",
-      "duracion": "01:45",
-      "sinopsis": "En Busca de Paz Tras la Muerte de Su Madre, Ellen Se Retira a un Pueblo Rural, Acogiendo a Su Primo Winthrop, Gravemente Traumatizado. Su Frágil Equilibrio Doméstico Se Rompe Cuando un Vecino Errático Advierte Que Winthrop Es Peligroso. A Medida Que Aumentan los Fenómenos Extraños, Ellen Lo Arriesga Todo Para Defender a Winthrop de una Peligrosa Entidad de Otro Mundo Decidida a Seguirle la Pista.",
-      "director": "Daniel Stamm",
-      "actores": "Carla Gugino, Lou Taylor Pucci, Katharine Isabelle, Roman Kinsella, Donald Sales, Jason McKinnon",
-      "estreno": "",
-      "puntaje": "",
-      "ficha": "",
-      "trailer_url": "",
-      "fuente_peli": "Cinerama",
-      "cines": [
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "20:20",
-                "22:20"
-              ]
-            }
-          ],
-          "horarios": [
-            "20:20",
-            "22:20"
-          ]
-        }
-      ],
-      "tmdb": {
-        "tmdb_id": 1500890,
-        "titulo_tmdb": "Lockbox",
-        "voto": 6.2,
-        "votos": 30,
-        "url_tmdb": "https://www.themoviedb.org/movie/1500890",
-        "imdb_id": "tt37369064",
-        "url_imdb": "https://www.imdb.com/title/tt37369064/",
-        "poster_tmdb": "https://image.tmdb.org/t/p/w500/mS8FN8YtpnzcOeKANWYVOMRRXow.jpg",
-        "director": "Daniel Stamm",
-        "reparto": [
-          {
-            "nombre": "Carla Gugino",
-            "personaje": "Ellen Hershbergen"
-          },
-          {
-            "nombre": "Lou Taylor Pucci",
-            "personaje": "Winthrop Benson"
-          },
-          {
-            "nombre": "Katharine Isabelle",
-            "personaje": "Vahna Minter"
-          },
-          {
-            "nombre": "Roman Kinsella",
-            "personaje": "Young Winthrop"
-          },
-          {
-            "nombre": "Donald Sales",
-            "personaje": "Det. Rousch"
-          },
-          {
-            "nombre": "Jason McKinnon",
-            "personaje": "Prosecutor Breslow"
-          }
-        ],
-        "generos": [
-          "Terror"
-        ],
-        "trailer": {},
-        "sinopsis_tmdb": "Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.",
-        "estreno": "2 jul 2026",
-        "duracion_min": 105,
-        "paises": [
-          "Estados Unidos",
-          "Canadá",
-          "Reino Unido"
-        ],
-        "idioma": "Inglés",
-        "titulo_original": "Lockbox"
-      }
-    },
-    {
-      "titulo": "Ratoncitos en Apuros",
-      "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/hvis_ingen_gar_i_fella-604226142-large.jpg",
-      "genero": "Dibujos",
-      "clasificacion": "Todo Espectador",
-      "duracion": "01:20",
-      "sinopsis": "Una Familia Acude a la Casa Abandonada de Su Tía Para Celebrar la Navidad en el Campo, Sin Saber Que una Familia de Ratones Ya Habita la Casa, y No Les Interesan las Visitas. Así Que Sólo Queda una Cosa Por Hacer: Poner Trampas, Estar Atentos y Defenderse.",
-      "director": "Henrik Martin Dahlsbakken",
-      "actores": "Pål Sverre Hagen, Sara Khorami, Flo Fagerli, Vegard Strand Eide, Jon Øigarden, Jakob Oftebro",
-      "estreno": "",
-      "puntaje": "",
-      "ficha": "",
-      "trailer_url": "",
-      "fuente_peli": "Cinerama",
-      "cines": [
-        {
-          "cine": "Cinerama Cajamarca MegaPlaza",
-          "cine_slug": "cinerama-cajamarca-megaplaza",
-          "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "15:00",
                 "16:30"
               ]
             }
           ],
           "horarios": [
-            "15:00",
             "16:30"
           ]
         }
       ],
       "tmdb": {
-        "tmdb_id": 1427833,
-        "titulo_tmdb": "Ratones al ataque: Operación Navidad",
-        "voto": 6.9,
-        "votos": 28,
-        "url_tmdb": "https://www.themoviedb.org/movie/1427833",
-        "imdb_id": "tt35727399",
-        "url_imdb": "https://www.imdb.com/title/tt35727399/",
-        "poster_tmdb": "https://image.tmdb.org/t/p/w500/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg",
-        "director": "Henrik Martin Dahlsbakken",
+        "tmdb_id": 1286656,
+        "titulo_tmdb": "Yo soy Rocky",
+        "voto": 8.3,
+        "votos": 130,
+        "url_tmdb": "https://www.themoviedb.org/movie/1286656",
+        "imdb_id": "tt11995650",
+        "url_imdb": "https://www.imdb.com/title/tt11995650/",
+        "poster_tmdb": "https://image.tmdb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
+        "director": "Peter Farrelly",
         "reparto": [
           {
-            "nombre": "Pål Sverre Hagen",
-            "personaje": "Peter"
+            "nombre": "Anthony Ippolito",
+            "personaje": "Sylvester Stallone"
           },
           {
-            "nombre": "Sara Khorami",
-            "personaje": "Sara"
+            "nombre": "AnnaSophia Robb",
+            "personaje": "Sasha Czack"
           },
           {
-            "nombre": "Flo Fagerli",
-            "personaje": "Daughter"
+            "nombre": "P.J. Byrne",
+            "personaje": "Irwin Winkler"
           },
           {
-            "nombre": "Vegard Strand Eide",
-            "personaje": "Mikkel"
+            "nombre": "Toby Kebbell",
+            "personaje": "Robert Chartoff"
           },
           {
-            "nombre": "Jon Øigarden",
-            "personaje": "Skadedyrutrydder"
+            "nombre": "Jay Duplass",
+            "personaje": "John Avildsen"
           },
           {
-            "nombre": "Jakob Oftebro",
-            "personaje": "Rasmus"
+            "nombre": "Tracy Letts",
+            "personaje": "Sandy Maddox"
           }
         ],
         "generos": [
-          "Familia",
-          "Animación",
-          "Comedia"
+          "Drama",
+          "Historia"
         ],
-        "trailer": {},
-        "sinopsis_tmdb": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse.",
-        "estreno": "6 nov 2025",
-        "duracion_min": 80,
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=JtkPJREm_9o",
+          "embed_id": "JtkPJREm_9o"
+        },
+        "sinopsis_tmdb": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
+        "estreno": "6 nov 2026",
+        "duracion_min": 128,
         "paises": [
-          "Norway"
+          "Estados Unidos",
+          "Australia"
         ],
-        "idioma": "NO",
-        "titulo_original": "Hvis ingen går i fella"
+        "idioma": "Inglés",
+        "titulo_original": "I Play Rocky"
       }
     }
   ],
@@ -1341,11 +1023,15 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "14:00",
+                "16:20",
                 "18:40"
               ]
             }
           ],
           "horarios": [
+            "14:00",
+            "16:20",
             "18:40"
           ]
         },
@@ -1377,6 +1063,7 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "15:40",
                 "18:50",
                 "21:00",
                 "22:00"
@@ -1384,6 +1071,7 @@
             }
           ],
           "horarios": [
+            "15:40",
             "18:50",
             "21:00",
             "22:00"
@@ -1398,12 +1086,14 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "14:10",
                 "19:10",
                 "21:30"
               ]
             }
           ],
           "horarios": [
+            "14:10",
             "19:10",
             "21:30"
           ]
@@ -1417,11 +1107,13 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "15:20",
                 "20:00"
               ]
             }
           ],
           "horarios": [
+            "15:20",
             "20:00"
           ]
         },
@@ -1434,14 +1126,33 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
+                "16:10",
                 "19:20",
                 "22:30"
               ]
             }
           ],
           "horarios": [
+            "16:10",
             "19:20",
             "22:30"
+          ]
+        },
+        {
+          "titulo": "Yo Soy Rocky",
+          "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
+          "genero": "Drama",
+          "clasificacion": "+14",
+          "formatos": [
+            {
+              "formato": "2D REGULAR DOBLADA",
+              "horarios": [
+                "16:30"
+              ]
+            }
+          ],
+          "horarios": [
+            "16:30"
           ]
         }
       ],
@@ -1449,261 +1160,21 @@
     },
     {
       "cine": "Cinerama Cajamarca MegaPlaza",
-      "cine_slug": "cinerama-cajamarca-megaplaza",
-      "direccion": "Jr. Sor Manuela Gil 151, CC MegaPlaza Cajamarca",
+      "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+      "direccion": "",
+      "peliculas": [],
+      "sin_programacion": true,
+      "nota": "No se pudo consultar su cartelera. Suele tener funciones a diario.",
+      "no_consultado": true,
       "url": "https://www.cinerama.com.pe/cines",
-      "fuente_cine": "Cinerama",
-      "peliculas": [
-        {
-          "titulo": "Avengers: Doomsday(preventa)",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/3d963823a9ed8dd4d81b637127f265bd.jpg",
-          "genero": "Accion",
-          "clasificacion": "Mayores de 14",
-          "duracion": "02:45",
-          "sinopsis": "Héroes Icónicos de Tres Universos Diferentes Se Encuentran en un Curso de Colisión Mortal y Enfrentan una Amenaza Existencial Como Nunca Antes Han Visto.",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "14:00",
-                "15:00",
-                "15:30",
-                "16:00",
-                "16:30",
-                "17:00",
-                "18:00",
-                "18:30",
-                "19:00",
-                "19:30",
-                "20:00",
-                "21:00",
-                "21:30",
-                "22:00",
-                "22:30",
-                "23:00"
-              ]
-            }
-          ],
-          "horarios": [
-            "14:00",
-            "15:00",
-            "15:30",
-            "16:00",
-            "16:30",
-            "17:00",
-            "18:00",
-            "18:30",
-            "19:00",
-            "19:30",
-            "20:00",
-            "21:00",
-            "21:30",
-            "22:00",
-            "22:30",
-            "23:00"
-          ]
-        },
-        {
-          "titulo": "Coquito: La Película",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/coquito_la_pelicula-182912914-large.jpg",
-          "genero": "Familiar",
-          "clasificacion": "Todo Espectador",
-          "duracion": "01:25",
-          "sinopsis": "En los Años 50, Everardo, un Joven Maestro Recién Graduado, Llega a Punta de Bombón, Arequipa, Para Fundar una Escuela en un País Marcado Por el Analfabetismo. Al Comprobar Que el Método Oficial Para Enseñar a Leer No Da Resultados, Crea Uno Propio y Desafía a las Autoridades Para Defenderlo. En el Pueblo Conoce a Coquito, un Niño Que Sueña Con Reencontrarse Con Su Madre Enferma. Mientras Ambos Fo",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "15:10",
-                "16:45"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:10",
-            "16:45"
-          ]
-        },
-        {
-          "titulo": "Hechizo: Bienvenidos A Hexe",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/hexed-580955074-large.jpg",
-          "genero": "Dibujos",
-          "clasificacion": "Todo Espectador",
-          "duracion": "01:46",
-          "sinopsis": "Billie, una Adolescente Impulsiva y Poco Convencional, Desata Accidentalmente Unos Poderes Mágicos Secretos y Sale Disparada de los Suburbios Hacia un Reino Mágico Llamado Hexe, Donde la Reciben Ms. Quill y Elias Quire. A Medida Que Se Desarrolla el Viaje de Billie, Descubre Misterios Familiares Que Podrían Cambiar Para Siempre el Mundo Mágico de las Brujas.",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "15:15",
-                "17:15",
-                "19:15"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:15",
-            "17:15",
-            "19:15"
-          ]
-        },
-        {
-          "titulo": "La Caja del Demonio",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/lockbox-968200291-large.jpg",
-          "genero": "Terror",
-          "clasificacion": "Mayores de 14",
-          "duracion": "01:45",
-          "sinopsis": "En Busca de Paz Tras la Muerte de Su Madre, Ellen Se Retira a un Pueblo Rural, Acogiendo a Su Primo Winthrop, Gravemente Traumatizado. Su Frágil Equilibrio Doméstico Se Rompe Cuando un Vecino Errático Advierte Que Winthrop Es Peligroso. A Medida Que Aumentan los Fenómenos Extraños, Ellen Lo Arriesga Todo Para Defender a Winthrop de una Peligrosa Entidad de Otro Mundo Decidida a Seguirle la Pista.",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "20:20",
-                "22:20"
-              ]
-            }
-          ],
-          "horarios": [
-            "20:20",
-            "22:20"
-          ]
-        },
-        {
-          "titulo": "La Nueva Focker",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/focker_in_law-118921931-large.jpg",
-          "genero": "Comedia",
-          "clasificacion": "Mayores de 14",
-          "duracion": "01:46",
-          "sinopsis": "Diez Años Después de los Últimos Eventos, los Papeles Se Invierten y Greg Focker (Ben Stiller) Se Enfrenta a Su Mayor Reto: Ser el Suegro. Cuando Su Hijo Henry Anuncia Su Compromiso, Greg Intenta Ser el Patriarca Comprensivo Que Nunca Tuvo, Pero la Presión Hace Que Afloren en Él Inseguridades y Termina Recurriendo a las Tácticas de Espionaje y Paranoia Que Aprendió del Mismísimo Jack Byrnes (Rober",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "18:20"
-              ]
-            }
-          ],
-          "horarios": [
-            "18:20"
-          ]
-        },
-        {
-          "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/the_hunger_games_sunrise_on_the_reaping-898198562-large.jpg",
-          "genero": "Accion",
-          "clasificacion": "Todo Espectador",
-          "duracion": "02:40",
-          "sinopsis": "El Mundo de Panem 24 Años Antes de los Acontecimientos de la Primera Película, Comenzando en la Mañana de la Cosecha de los 50º Juegos del Hambre, También Denominados Como el Segundo Vasallaje de los Veinticinco. Allí Participa un Joven Haymitch Abernathy.",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "15:45",
-                "18:45",
-                "21:45"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:45",
-            "18:45",
-            "21:45"
-          ]
-        },
-        {
-          "titulo": "Noche Sin Paz 2",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/violent_night_2-456466876-large.jpg",
-          "genero": "Terror",
-          "clasificacion": "Mayores de 14",
-          "duracion": "01:50",
-          "sinopsis": "Continuación de 'Noche de Paz' (2022). El No Tan Simpático Papá Noel Vuelve a Enfundarse Su Traje Para Medirse Con un Despiadado Gánster Que Se Dedica a Aterrorizar a las Tiendas del Centro Comercial Silver Bell. Pero Santa Claus Olvida el Verdadero Significado de la Navidad Cuando la Bulliciosa Comunidad del Centro Comercial Le Necesita de Verdad. Deberá Encontrar una Forma Para Vencer a los Mato",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "16:15",
-                "18:15",
-                "20:15",
-                "22:15"
-              ]
-            }
-          ],
-          "horarios": [
-            "16:15",
-            "18:15",
-            "20:15",
-            "22:15"
-          ]
-        },
-        {
-          "titulo": "Olaya",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/olaya-606211051-large.jpg",
-          "genero": "Drama",
-          "clasificacion": "Mayores de 14",
-          "duracion": "01:44",
-          "sinopsis": "José Olaya, el Héroe Nacional Que Desafió Al Mar Por la Independencia del Perú. Un Humilde Pescador Acepta la Misión de Atravesar 23 Kilómetros de Mar Abierto Llevando Mensajes Decisivos Para la Causa de la Libertad",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "18:00",
-                "20:00"
-              ]
-            }
-          ],
-          "horarios": [
-            "18:00",
-            "20:00"
-          ]
-        },
-        {
-          "titulo": "Ratoncitos en Apuros",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/hvis_ingen_gar_i_fella-604226142-large.jpg",
-          "genero": "Dibujos",
-          "clasificacion": "Todo Espectador",
-          "duracion": "01:20",
-          "sinopsis": "Una Familia Acude a la Casa Abandonada de Su Tía Para Celebrar la Navidad en el Campo, Sin Saber Que una Familia de Ratones Ya Habita la Casa, y No Les Interesan las Visitas. Así Que Sólo Queda una Cosa Por Hacer: Poner Trampas, Estar Atentos y Defenderse.",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "15:00",
-                "16:30"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:00",
-            "16:30"
-          ]
-        },
-        {
-          "titulo": "Spider Man: Un Nuevo Dia",
-          "poster": "https://www.cinerama.com.pe/_admin/assets/images/peliculas/NUEVONUEVODIA.jpg",
-          "genero": "Accion",
-          "clasificacion": "Todo Espectador",
-          "duracion": "02:30",
-          "sinopsis": "Han Pasado Cuatro Años Desde los Acontecimientos de No Way Home, y Peter Parker Ahora Es un Adulto Que Vive Completamente Solo, Ha Desaparecido Voluntariamente de las Vidas y Recuerdos de Quienes Ama. Combatiendo el Crimen en una Nueva York Que Ya No Conoce Su Nombre, Se Ha Dedicado Por Completo a Proteger Su Ciudad—un Spider-man a Tiempo Completo—, Pero a Medida Que Aumentan las Exigencias Sobre ",
-          "formatos": [
-            {
-              "formato": "",
-              "horarios": [
-                "21:15",
-                "22:00"
-              ]
-            }
-          ],
-          "horarios": [
-            "21:15",
-            "22:00"
-          ]
-        }
-      ]
+      "cine_original": "Cajamarca Megaplaza (Cinerama)"
     }
   ],
   "estado": "ok",
   "fuentes_extra": [
-    "Cineplanet",
-    "Cinerama"
+    "Cineplanet"
+  ],
+  "notas": [
+    "Cinerama: NO_CONSULTADO: HTTPError: HTTP Error 500: Internal Server Error"
   ]
 }
