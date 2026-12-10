@@ -2,12 +2,12 @@
   "ciudad": "cajamarca",
   "titulo": "Cines en Cajamarca",
   "fuente": "https://www.carteleracine.pe/cartelera/cajamarca-c252",
-  "actualizado": "2026-12-09 07:38",
+  "actualizado": "2026-12-09 23:02",
   "fecha_objetivo": "2026-12-09",
   "peliculas": [
     {
       "titulo": "Noche Sin Paz 2",
-      "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
+      "poster": "",
       "cines": [
         {
           "cine": "Movie Time Cajamarca",
@@ -26,26 +26,25 @@
           ]
         },
         {
-          "cine": "CinePlanet Cajamarca Real Plaza",
-          "cine_slug": "cp-cajamarca",
-          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
-          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "fuente_cine": "Cineplanet",
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
           "formatos": [
             {
-              "formato": "2D REGULAR DOBLADA",
+              "formato": "",
               "horarios": [
-                "14:10",
-                "19:10",
-                "21:30"
+                "16:15",
+                "18:15",
+                "20:15",
+                "22:15"
               ]
             }
           ],
           "horarios": [
-            "14:10",
-            "19:10",
-            "21:30"
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
           ]
         }
       ],
@@ -56,14 +55,14 @@
       "actores": "Kristen Bell, David Harbour, Daniela Melchior, Jared Harris, Joe Pantoliano, Maxwell Friedman, Andrew Bachelor",
       "estreno": "",
       "ficha": "https://www.carteleracine.pe/cajamarca/noche-sin-paz-2-12413_252",
-      "trailer_url": "https://www.youtube.com/watch?v=q6OtvCw1toc",
-      "sinopsis": "Santa Claus deja atrás la tranquilidad del Polo Norte para enfrentarse a una amenaza que pone en peligro a toda una comunidad. Tras haber perdido sus poderes y olvidar el verdadero sentido de la Navidad, deberá luchar contra un despiadado criminal que aterroriza a los comerciantes del centro comercial Silver Bell. Con la ayuda inesperada de la Señora Claus, Santa tendrá que redescubrir su propósit",
+      "trailer_url": "https://www.youtube.com/results?search_query=Noche%20Sin%20Paz%202%20trailer%20espanol",
+      "sinopsis": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
       "puntaje": "",
       "tmdb": {
         "tmdb_id": 1078446,
         "titulo_tmdb": "Noche de paz 2",
-        "voto": 6.8,
-        "votos": 59,
+        "voto": 6.6,
+        "votos": 62,
         "url_tmdb": "https://www.themoviedb.org/movie/1078446",
         "imdb_id": "tt32432428",
         "url_imdb": "https://www.imdb.com/title/tt32432428/",
@@ -114,6 +113,91 @@
       }
     },
     {
+      "titulo": "La Caja del Demonio",
+      "poster": "",
+      "cines": [
+        {
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "20:20",
+                "22:20"
+              ]
+            }
+          ],
+          "horarios": [
+            "20:20",
+            "22:20"
+          ]
+        }
+      ],
+      "genero": "Terror",
+      "duracion": "105 minutos",
+      "clasificacion": "12 Años",
+      "director": "Daniel Stamm",
+      "actores": "Carla Gugino, Lou Taylor Pucci, Katharine Isabelle, Jed Rees, Donald Sales, Aedan Edwards",
+      "estreno": "",
+      "ficha": "https://www.carteleracine.pe/cajamarca/la-caja-del-demonio-12390_252",
+      "trailer_url": "https://www.youtube.com/results?search_query=La%20Caja%20del%20Demonio%20trailer%20espanol",
+      "sinopsis": "Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.",
+      "puntaje": "",
+      "tmdb": {
+        "tmdb_id": 1500890,
+        "titulo_tmdb": "Lockbox",
+        "voto": 6.3,
+        "votos": 29,
+        "url_tmdb": "https://www.themoviedb.org/movie/1500890",
+        "imdb_id": "tt37369064",
+        "url_imdb": "https://www.imdb.com/title/tt37369064/",
+        "poster_tmdb": "https://image.tmdb.org/t/p/w500/mS8FN8YtpnzcOeKANWYVOMRRXow.jpg",
+        "director": "Daniel Stamm",
+        "reparto": [
+          {
+            "nombre": "Carla Gugino",
+            "personaje": "Ellen Hershbergen"
+          },
+          {
+            "nombre": "Lou Taylor Pucci",
+            "personaje": "Winthrop Benson"
+          },
+          {
+            "nombre": "Katharine Isabelle",
+            "personaje": "Vahna Minter"
+          },
+          {
+            "nombre": "Roman Kinsella",
+            "personaje": "Young Winthrop"
+          },
+          {
+            "nombre": "Donald Sales",
+            "personaje": "Det. Rousch"
+          },
+          {
+            "nombre": "Jason McKinnon",
+            "personaje": "Prosecutor Breslow"
+          }
+        ],
+        "generos": [
+          "Terror"
+        ],
+        "trailer": {},
+        "sinopsis_tmdb": "Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.",
+        "estreno": "2 jul 2026",
+        "duracion_min": 105,
+        "paises": [
+          "Estados Unidos",
+          "Canadá",
+          "Reino Unido"
+        ],
+        "idioma": "Inglés",
+        "titulo_original": "Lockbox"
+      }
+    },
+    {
       "titulo": "Olaya",
       "poster": "https://cdn.carteleracine.pe/cine/2026/11/olaya-48172-1.jpg",
       "cines": [
@@ -134,23 +218,20 @@
           ]
         },
         {
-          "cine": "CinePlanet Cajamarca Real Plaza",
-          "cine_slug": "cp-cajamarca",
-          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
-          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "fuente_cine": "Cineplanet",
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
           "formatos": [
             {
-              "formato": "2D REGULAR DOBLADA",
+              "formato": "",
               "horarios": [
-                "15:20",
+                "18:00",
                 "20:00"
               ]
             }
           ],
           "horarios": [
-            "15:20",
+            "18:00",
             "20:00"
           ]
         }
@@ -162,8 +243,8 @@
       "actores": "Aníbal Lozano Herrera, Beto Benites, Mayella Lloclla, Daniela Feijoó, Emanuel Soriano, Reynaldo Pacheco, Miguel Dávalos, Ebelin Ortiz y Silvana Goycochea.",
       "estreno": "",
       "ficha": "https://www.carteleracine.pe/cajamarca/olaya-12411_252",
-      "trailer_url": "https://www.youtube.com/watch?v=SupTflmIEiE",
-      "sinopsis": "José Olaya, el héroe nacional que desafió al mar por la Independencia del Perú. Un humilde pescador acepta la misión de atravesar 23 kilómetros de mar abierto llevando mensajes decisivos para la causa de la libertad.",
+      "trailer_url": "https://www.youtube.com/results?search_query=Olaya%20trailer%20espanol",
+      "sinopsis": "La historia real del héroe nacional José Olaya. Un humilde pescador se convierte en la última esperanza de la Independencia del Perú cuando acepta una misión imposible: atravesar 23 kilómetros de mar abierto con un mensaje decisivo.",
       "puntaje": "",
       "tmdb": {
         "tmdb_id": 1726079,
@@ -220,6 +301,226 @@
       }
     },
     {
+      "titulo": "Avengers: Doomsday",
+      "poster": "https://cdn.carteleracine.pe/cine/2026/8/avengers-doomsday-47702-0.webp",
+      "cines": [
+        {
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "14:00",
+                "15:00",
+                "15:30",
+                "16:00",
+                "16:30",
+                "17:00",
+                "18:00",
+                "18:30",
+                "19:00",
+                "19:30",
+                "20:00",
+                "21:00",
+                "21:30",
+                "22:00",
+                "22:30",
+                "23:00"
+              ]
+            }
+          ],
+          "horarios": [
+            "14:00",
+            "15:00",
+            "15:30",
+            "16:00",
+            "16:30",
+            "17:00",
+            "18:00",
+            "18:30",
+            "19:00",
+            "19:30",
+            "20:00",
+            "21:00",
+            "21:30",
+            "22:00",
+            "22:30",
+            "23:00"
+          ]
+        }
+      ],
+      "genero": "Ciencia Ficción",
+      "duracion": "Por Confirmar",
+      "clasificacion": "12 Años",
+      "director": "Anthony Russo,Joe Russo",
+      "actores": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie",
+      "estreno": "",
+      "ficha": "https://www.carteleracine.pe/cajamarca/avengers-doomsday-12232_252",
+      "trailer_url": "https://www.youtube.com/results?search_query=Avengers%3A%20Doomsday%20trailer%20espanol",
+      "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "puntaje": "",
+      "tmdb": {
+        "tmdb_id": 1003596,
+        "titulo_tmdb": "Vengadores: Doomsday",
+        "voto": null,
+        "votos": 0,
+        "url_tmdb": "https://www.themoviedb.org/movie/1003596",
+        "imdb_id": "tt21357150",
+        "url_imdb": "https://www.imdb.com/title/tt21357150/",
+        "poster_tmdb": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+        "director": "Joe Russo, Anthony Russo",
+        "reparto": [
+          {
+            "nombre": "Robert Downey Jr.",
+            "personaje": "Victor von Doom  / Doctor Doom"
+          },
+          {
+            "nombre": "Chris Evans",
+            "personaje": "Steve Rogers"
+          },
+          {
+            "nombre": "Chris Hemsworth",
+            "personaje": "Thor"
+          },
+          {
+            "nombre": "Pedro Pascal",
+            "personaje": "Reed Richards / Mister Fantastic"
+          },
+          {
+            "nombre": "Paul Rudd",
+            "personaje": "Scott Lang / Ant-Man"
+          },
+          {
+            "nombre": "Anthony Mackie",
+            "personaje": "Sam Wilson / Captain America"
+          }
+        ],
+        "generos": [
+          "Ciencia ficción",
+          "Acción",
+          "Aventura"
+        ],
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=Za9hdie_SPg",
+          "embed_id": "Za9hdie_SPg"
+        },
+        "sinopsis_tmdb": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+        "estreno": "16 dic 2026",
+        "duracion_min": 165,
+        "paises": [
+          "Estados Unidos"
+        ],
+        "idioma": "Inglés",
+        "titulo_original": "Avengers: Doomsday"
+      }
+    },
+    {
+      "titulo": "La Nueva Focker",
+      "poster": "https://cdn.carteleracine.pe/cine/2026/11/la-nueva-focker-48095-0.webp",
+      "cines": [
+        {
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "18:20"
+              ]
+            }
+          ],
+          "horarios": [
+            "18:20"
+          ]
+        },
+        {
+          "cine": "CinePlanet Cajamarca Real Plaza",
+          "cine_slug": "cp-cajamarca",
+          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
+          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
+          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
+          "fuente_cine": "Cineplanet",
+          "formatos": [
+            {
+              "formato": "2D REGULAR DOBLADA",
+              "horarios": [
+                "22:20"
+              ]
+            }
+          ],
+          "horarios": [
+            "22:20"
+          ]
+        }
+      ],
+      "genero": "Comedia",
+      "duracion": "105 minutos",
+      "clasificacion": "12 Años",
+      "director": "John Hamburg",
+      "actores": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Teri Polo, Beanie Feldstein",
+      "estreno": "",
+      "ficha": "https://www.carteleracine.pe/cajamarca/la-nueva-focker-12381_252",
+      "trailer_url": "https://youtu.be/hdO981PbkCY",
+      "sinopsis": "El círculo de confianza acaba de crecer. El ícono de la comedia y ganador del Emmy Ben Stiller y el dos veces ganador del Oscar (r) Robert De Niro se reúnen, junto a la ganadora del Grammy y nominada al Oscar (r) Ariana Grande, en un nuevo capítulo de la exitosa franquicia de Los Fockers.",
+      "puntaje": "",
+      "tmdb": {
+        "tmdb_id": 1400336,
+        "titulo_tmdb": "Ahora los suegros son ellos",
+        "voto": 7.0,
+        "votos": 133,
+        "url_tmdb": "https://www.themoviedb.org/movie/1400336",
+        "imdb_id": "tt34966140",
+        "url_imdb": "https://www.imdb.com/title/tt34966140/",
+        "poster_tmdb": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+        "director": "John Hamburg",
+        "reparto": [
+          {
+            "nombre": "Ben Stiller",
+            "personaje": "Greg Focker"
+          },
+          {
+            "nombre": "Robert De Niro",
+            "personaje": "Jack Byrnes"
+          },
+          {
+            "nombre": "Ariana Grande",
+            "personaje": "Olivia Jones"
+          },
+          {
+            "nombre": "Skyler Gisondo",
+            "personaje": "Henry Focker"
+          },
+          {
+            "nombre": "Teri Polo",
+            "personaje": "Pam Byrnes-Focker"
+          },
+          {
+            "nombre": "Beanie Feldstein",
+            "personaje": "Samantha Focker"
+          }
+        ],
+        "generos": [
+          "Comedia",
+          "Romance"
+        ],
+        "trailer": {
+          "url": "https://www.youtube.com/watch?v=j0MROuSV-pA",
+          "embed_id": "j0MROuSV-pA"
+        },
+        "sinopsis_tmdb": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+        "estreno": "21 nov 2026",
+        "duracion_min": 105,
+        "paises": [
+          "Estados Unidos"
+        ],
+        "idioma": "Inglés",
+        "titulo_original": "Focker In-Law"
+      }
+    },
+    {
       "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
       "poster": "https://cdn.carteleracine.pe/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834-0.webp",
       "cines": [
@@ -240,28 +541,23 @@
           ]
         },
         {
-          "cine": "CinePlanet Cajamarca Real Plaza",
-          "cine_slug": "cp-cajamarca",
-          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
-          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "fuente_cine": "Cineplanet",
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
           "formatos": [
             {
-              "formato": "2D REGULAR DOBLADA",
+              "formato": "",
               "horarios": [
-                "15:40",
-                "18:50",
-                "21:00",
-                "22:00"
+                "15:45",
+                "18:45",
+                "21:45"
               ]
             }
           ],
           "horarios": [
-            "15:40",
-            "18:50",
-            "21:00",
-            "22:00"
+            "15:45",
+            "18:45",
+            "21:45"
           ]
         }
       ],
@@ -272,14 +568,14 @@
       "actores": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close, Whitney Peak",
       "estreno": "",
       "ficha": "https://www.carteleracine.pe/cajamarca/los-juegos-del-hambre-amanecer-en-la-cosecha-12283_252",
-      "trailer_url": "https://www.youtube.com/watch?v=pZQ4KJiW6VI",
-      "sinopsis": "Mucho antes de que Katniss Everdeen se ofreciera como tributo, existió otro sobreviviente. La historia nos lleva 24 años antes de los eventos de la saga original, al amanecer del día de la cosecha de los 50° Juegos del Hambre, conocidos como el Second Quarter Quell. En esta edición especial, el Capitolio impone una regla brutal: cada distrito deberá enviar el doble de tributos, convirtiendo la are",
+      "trailer_url": "https://www.youtube.com/results?search_query=Los%20Juegos%20Del%20Hambre%3A%20Amanecer%20En%20La%20Cosecha%20trailer%20espanol",
+      "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "puntaje": "",
       "tmdb": {
         "tmdb_id": 1300968,
         "titulo_tmdb": "Los juegos del hambre: Amanecer en la cosecha",
         "voto": 7.6,
-        "votos": 648,
+        "votos": 653,
         "url_tmdb": "https://www.themoviedb.org/movie/1300968",
         "imdb_id": "tt32558705",
         "url_imdb": "https://www.imdb.com/title/tt32558705/",
@@ -354,6 +650,24 @@
             "20:05",
             "21:25"
           ]
+        },
+        {
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "21:15",
+                "22:00"
+              ]
+            }
+          ],
+          "horarios": [
+            "21:15",
+            "22:00"
+          ]
         }
       ],
       "genero": "Ciencia Ficción",
@@ -370,7 +684,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7468,
+        "votos": 7482,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -446,26 +760,23 @@
           ]
         },
         {
-          "cine": "CinePlanet Cajamarca Real Plaza",
-          "cine_slug": "cp-cajamarca",
-          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
-          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "fuente_cine": "Cineplanet",
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
           "formatos": [
             {
-              "formato": "2D REGULAR DOBLADA",
+              "formato": "",
               "horarios": [
-                "14:00",
-                "16:20",
-                "18:40"
+                "15:15",
+                "17:15",
+                "19:15"
               ]
             }
           ],
           "horarios": [
-            "14:00",
-            "16:20",
-            "18:40"
+            "15:15",
+            "17:15",
+            "19:15"
           ]
         }
       ],
@@ -476,14 +787,14 @@
       "actores": "Tracey Ullman, Walton Goggins, Hailee Steinfeld, Alan Tudyk & Jodie Foster.",
       "estreno": "",
       "ficha": "https://www.carteleracine.pe/cajamarca/hechizo-bienvenidos-a-hexe-12389_252",
-      "trailer_url": "https://youtu.be/9NpBMpYzZaw",
-      "sinopsis": "Billie descubre habilidades mágicas secretas que, una vez develadas, la conducen fuera de los suburbios y hacia un reino mágico llamado Hexe, donde es recibida por Ms. Quill y Elias Quill A lo largo de su asombroso viaje, Billie descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
+      "trailer_url": "https://www.youtube.com/results?search_query=Hechizo%3A%20Bienvenidos%20A%20Hexe%20trailer%20espanol",
+      "sinopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
       "puntaje": "",
       "tmdb": {
         "tmdb_id": 1538497,
         "titulo_tmdb": "Hechizo: Bienvenidos a Hexe",
         "voto": 6.4,
-        "votos": 105,
+        "votos": 106,
         "url_tmdb": "https://www.themoviedb.org/movie/1538497",
         "imdb_id": "tt38077943",
         "url_imdb": "https://www.imdb.com/title/tt38077943/",
@@ -556,6 +867,24 @@
           "horarios": [
             "16:15"
           ]
+        },
+        {
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "15:10",
+                "16:45"
+              ]
+            }
+          ],
+          "horarios": [
+            "15:10",
+            "16:45"
+          ]
         }
       ],
       "genero": "Familiar",
@@ -571,8 +900,8 @@
       "tmdb": {
         "tmdb_id": 1740215,
         "titulo_tmdb": "Coquito: la película",
-        "voto": null,
-        "votos": 0,
+        "voto": 6.0,
+        "votos": 1,
         "url_tmdb": "https://www.themoviedb.org/movie/1740215",
         "imdb_id": "",
         "url_imdb": "",
@@ -612,94 +941,88 @@
       }
     },
     {
-      "titulo": "La Nueva Focker",
-      "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
-      "genero": "Comedia",
-      "clasificacion": "+14",
-      "duracion": "106 min",
-      "director": "John Hamburg",
-      "actores": "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo, Teri Polo, Beanie Feldstein",
-      "estreno": "",
-      "sinopsis": "El círculo de confianza acaba de crecer. El ícono de la comedia y ganador del Emmy Ben Stiller y el dos veces ganador del Oscar (r) Robert De Niro se reúnen, junto a la ganadora del Grammy y nominada al Oscar (r) Ariana Grande, en un nuevo capítulo de la exitosa franquicia de Los Fockers.",
-      "puntaje": "",
-      "ficha": "",
-      "trailer_url": "https://youtu.be/hdO981PbkCY",
-      "fuente_peli": "Cineplanet",
+      "titulo": "Ratoncitos en Apuros",
+      "poster": "https://cdn.carteleracine.pe/cine/2026/11/ratoncitos-en-apuros-48093-0.webp",
       "cines": [
         {
-          "cine": "CinePlanet Cajamarca Real Plaza",
-          "cine_slug": "cp-cajamarca",
-          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
-          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "fuente_cine": "Cineplanet",
+          "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+          "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+          "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
           "formatos": [
             {
-              "formato": "2D REGULAR DOBLADA",
+              "formato": "",
               "horarios": [
-                "17:40",
-                "22:20"
+                "15:00",
+                "16:30"
               ]
             }
           ],
           "horarios": [
-            "17:40",
-            "22:20"
+            "15:00",
+            "16:30"
           ]
         }
       ],
+      "genero": "Comedia",
+      "duracion": "80 minutos",
+      "clasificacion": "Todos",
+      "director": "Henrik Martin Dahlsbakken",
+      "actores": "Pål Sverre Hagen, Sara Khorami, Vegard Strand Eide, Flo Fagerli, Jon Øigarden, Jakob Oftebro, Vivild Falk Berg, Charlotte Frogner y Jonis Josef.",
+      "estreno": "",
+      "ficha": "https://www.carteleracine.pe/cajamarca/ratoncitos-en-apuros-12379_252",
+      "trailer_url": "https://www.youtube.com/results?search_query=Ratoncitos%20en%20Apuros%20trailer%20espanol",
+      "sinopsis": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse.",
+      "puntaje": "",
       "tmdb": {
-        "tmdb_id": 1400336,
-        "titulo_tmdb": "Ahora los suegros son ellos",
-        "voto": 7.0,
-        "votos": 129,
-        "url_tmdb": "https://www.themoviedb.org/movie/1400336",
-        "imdb_id": "tt34966140",
-        "url_imdb": "https://www.imdb.com/title/tt34966140/",
-        "poster_tmdb": "https://image.tmdb.org/t/p/w500/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-        "director": "John Hamburg",
+        "tmdb_id": 1427833,
+        "titulo_tmdb": "Ratones al ataque: Operación Navidad",
+        "voto": 6.9,
+        "votos": 28,
+        "url_tmdb": "https://www.themoviedb.org/movie/1427833",
+        "imdb_id": "tt35727399",
+        "url_imdb": "https://www.imdb.com/title/tt35727399/",
+        "poster_tmdb": "https://image.tmdb.org/t/p/w500/tEpDFz33WclWa0c1rxLhqM2DNFE.jpg",
+        "director": "Henrik Martin Dahlsbakken",
         "reparto": [
           {
-            "nombre": "Ben Stiller",
-            "personaje": "Greg Focker"
+            "nombre": "Pål Sverre Hagen",
+            "personaje": "Peter"
           },
           {
-            "nombre": "Robert De Niro",
-            "personaje": "Jack Byrnes"
+            "nombre": "Sara Khorami",
+            "personaje": "Sara"
           },
           {
-            "nombre": "Ariana Grande",
-            "personaje": "Olivia Jones"
+            "nombre": "Flo Fagerli",
+            "personaje": "Daughter"
           },
           {
-            "nombre": "Skyler Gisondo",
-            "personaje": "Henry Focker"
+            "nombre": "Vegard Strand Eide",
+            "personaje": "Mikkel"
           },
           {
-            "nombre": "Teri Polo",
-            "personaje": "Pam Byrnes-Focker"
+            "nombre": "Jon Øigarden",
+            "personaje": "Skadedyrutrydder"
           },
           {
-            "nombre": "Beanie Feldstein",
-            "personaje": "Samantha Focker"
+            "nombre": "Jakob Oftebro",
+            "personaje": "Rasmus"
           }
         ],
         "generos": [
-          "Comedia",
-          "Romance"
+          "Familia",
+          "Animación",
+          "Comedia"
         ],
-        "trailer": {
-          "url": "https://www.youtube.com/watch?v=j0MROuSV-pA",
-          "embed_id": "j0MROuSV-pA"
-        },
-        "sinopsis_tmdb": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-        "estreno": "21 nov 2026",
-        "duracion_min": 105,
+        "trailer": {},
+        "sinopsis_tmdb": "Una familia acude a la casa abandonada de su tía para celebrar la Navidad en el campo, sin saber que una familia de ratones ya habita la casa, y no les interesan las visitas. Así que sólo queda una cosa por hacer: poner trampas, estar atentos y defenderse.",
+        "estreno": "6 nov 2025",
+        "duracion_min": 80,
         "paises": [
-          "Estados Unidos"
+          "Norway"
         ],
-        "idioma": "Inglés",
-        "titulo_original": "Focker In-Law"
+        "idioma": "NO",
+        "titulo_original": "Hvis ingen går i fella"
       }
     },
     {
@@ -728,15 +1051,11 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "16:10",
-                "19:20",
                 "22:30"
               ]
             }
           ],
           "horarios": [
-            "16:10",
-            "19:20",
             "22:30"
           ]
         }
@@ -745,7 +1064,7 @@
         "tmdb_id": 969681,
         "titulo_tmdb": "Spider-Man: Brand New Day",
         "voto": 8.4,
-        "votos": 7468,
+        "votos": 7480,
         "url_tmdb": "https://www.themoviedb.org/movie/969681",
         "imdb_id": "tt22084616",
         "url_imdb": "https://www.imdb.com/title/tt22084616/",
@@ -794,96 +1113,6 @@
         ],
         "idioma": "Inglés",
         "titulo_original": "Spider-Man: Brand New Day"
-      }
-    },
-    {
-      "titulo": "Yo Soy Rocky",
-      "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
-      "genero": "Drama",
-      "clasificacion": "+14",
-      "duracion": "128 min",
-      "director": "Peter Farrelly",
-      "actores": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass, Tracy Letts",
-      "estreno": "",
-      "sinopsis": "Un actor fracasado escribe la historia definitiva de un perdedor y debe luchar por su oportunidad de interpretar el papel de su vida: Rocky Balboa.",
-      "puntaje": "",
-      "ficha": "",
-      "trailer_url": "https://www.youtube.com/watch?v=KKquTgKlXJY&t=1s",
-      "fuente_peli": "Cineplanet",
-      "cines": [
-        {
-          "cine": "CinePlanet Cajamarca Real Plaza",
-          "cine_slug": "cp-cajamarca",
-          "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
-          "url": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
-          "fuente_cine": "Cineplanet",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "16:30"
-              ]
-            }
-          ],
-          "horarios": [
-            "16:30"
-          ]
-        }
-      ],
-      "tmdb": {
-        "tmdb_id": 1286656,
-        "titulo_tmdb": "Yo soy Rocky",
-        "voto": 8.3,
-        "votos": 130,
-        "url_tmdb": "https://www.themoviedb.org/movie/1286656",
-        "imdb_id": "tt11995650",
-        "url_imdb": "https://www.imdb.com/title/tt11995650/",
-        "poster_tmdb": "https://image.tmdb.org/t/p/w500/n8Nfb2jIUCOIVHjF0u89TIQ5ZfY.jpg",
-        "director": "Peter Farrelly",
-        "reparto": [
-          {
-            "nombre": "Anthony Ippolito",
-            "personaje": "Sylvester Stallone"
-          },
-          {
-            "nombre": "AnnaSophia Robb",
-            "personaje": "Sasha Czack"
-          },
-          {
-            "nombre": "P.J. Byrne",
-            "personaje": "Irwin Winkler"
-          },
-          {
-            "nombre": "Toby Kebbell",
-            "personaje": "Robert Chartoff"
-          },
-          {
-            "nombre": "Jay Duplass",
-            "personaje": "John Avildsen"
-          },
-          {
-            "nombre": "Tracy Letts",
-            "personaje": "Sandy Maddox"
-          }
-        ],
-        "generos": [
-          "Drama",
-          "Historia"
-        ],
-        "trailer": {
-          "url": "https://www.youtube.com/watch?v=JtkPJREm_9o",
-          "embed_id": "JtkPJREm_9o"
-        },
-        "sinopsis_tmdb": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-        "estreno": "6 nov 2026",
-        "duracion_min": 128,
-        "paises": [
-          "Estados Unidos",
-          "Australia"
-        ],
-        "idioma": "Inglés",
-        "titulo_original": "I Play Rocky"
       }
     }
   ],
@@ -1007,6 +1236,240 @@
       "cine_original": "CAJAMARCA - MOVIE TIME"
     },
     {
+      "cine": "CAJAMARCA MEGAPLAZA - CINERAMA - CAJAMARCA",
+      "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
+      "direccion": "Jr Sor Manuela Gil 151 / Centro Comercial Megaplaza",
+      "peliculas": [
+        {
+          "titulo": "Noche Sin Paz 2",
+          "poster": "",
+          "genero": "Acción",
+          "clasificacion": "12 Años",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "16:15",
+                "18:15",
+                "20:15",
+                "22:15"
+              ]
+            }
+          ],
+          "horarios": [
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ]
+        },
+        {
+          "titulo": "La Caja del Demonio",
+          "poster": "",
+          "genero": "Terror",
+          "clasificacion": "12 Años",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "20:20",
+                "22:20"
+              ]
+            }
+          ],
+          "horarios": [
+            "20:20",
+            "22:20"
+          ]
+        },
+        {
+          "titulo": "Olaya",
+          "poster": "https://cdn.carteleracine.pe/cine/2026/11/olaya-48172-1.jpg",
+          "genero": "Drama",
+          "clasificacion": "12 Años",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "18:00",
+                "20:00"
+              ]
+            }
+          ],
+          "horarios": [
+            "18:00",
+            "20:00"
+          ]
+        },
+        {
+          "titulo": "Avengers: Doomsday",
+          "poster": "https://cdn.carteleracine.pe/cine/2026/8/avengers-doomsday-47702-0.webp",
+          "genero": "Ciencia Ficción",
+          "clasificacion": "12 Años",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "14:00",
+                "15:00",
+                "15:30",
+                "16:00",
+                "16:30",
+                "17:00",
+                "18:00",
+                "18:30",
+                "19:00",
+                "19:30",
+                "20:00",
+                "21:00",
+                "21:30",
+                "22:00",
+                "22:30",
+                "23:00"
+              ]
+            }
+          ],
+          "horarios": [
+            "14:00",
+            "15:00",
+            "15:30",
+            "16:00",
+            "16:30",
+            "17:00",
+            "18:00",
+            "18:30",
+            "19:00",
+            "19:30",
+            "20:00",
+            "21:00",
+            "21:30",
+            "22:00",
+            "22:30",
+            "23:00"
+          ]
+        },
+        {
+          "titulo": "La Nueva Focker",
+          "poster": "https://cdn.carteleracine.pe/cine/2026/11/la-nueva-focker-48095-0.webp",
+          "genero": "Comedia",
+          "clasificacion": "12 Años",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "18:20"
+              ]
+            }
+          ],
+          "horarios": [
+            "18:20"
+          ]
+        },
+        {
+          "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+          "poster": "https://cdn.carteleracine.pe/cine/2026/9/los-juegos-del-hambre-amanecer-en-la-cosecha-47834-0.webp",
+          "genero": "Acción",
+          "clasificacion": "12 Años",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "15:45",
+                "18:45",
+                "21:45"
+              ]
+            }
+          ],
+          "horarios": [
+            "15:45",
+            "18:45",
+            "21:45"
+          ]
+        },
+        {
+          "titulo": "Spider Man: Un Nuevo Dia",
+          "poster": "https://cdn.carteleracine.pe/cine/2026/5/spider-man-un-nuevo-dia-47429-0.webp",
+          "genero": "Ciencia Ficción",
+          "clasificacion": "12 Años",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "21:15",
+                "22:00"
+              ]
+            }
+          ],
+          "horarios": [
+            "21:15",
+            "22:00"
+          ]
+        },
+        {
+          "titulo": "Hechizo: Bienvenidos A Hexe",
+          "poster": "https://cdn.carteleracine.pe/cine/2026/11/hechizo-bienvenidos-a-hexe-48121-0.webp",
+          "genero": "Animado",
+          "clasificacion": "7 Años",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "15:15",
+                "17:15",
+                "19:15"
+              ]
+            }
+          ],
+          "horarios": [
+            "15:15",
+            "17:15",
+            "19:15"
+          ]
+        },
+        {
+          "titulo": "Coquito: La Película",
+          "poster": "https://cdn.carteleracine.pe/cine/2026/11/coquito-la-pelicula-48125-0.webp",
+          "genero": "Familiar",
+          "clasificacion": "Todos",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "15:10",
+                "16:45"
+              ]
+            }
+          ],
+          "horarios": [
+            "15:10",
+            "16:45"
+          ]
+        },
+        {
+          "titulo": "Ratoncitos en Apuros",
+          "poster": "https://cdn.carteleracine.pe/cine/2026/11/ratoncitos-en-apuros-48093-0.webp",
+          "genero": "Comedia",
+          "clasificacion": "Todos",
+          "formatos": [
+            {
+              "formato": "",
+              "horarios": [
+                "15:00",
+                "16:30"
+              ]
+            }
+          ],
+          "horarios": [
+            "15:00",
+            "16:30"
+          ]
+        }
+      ],
+      "no_consultado": true,
+      "nota": "No se pudo consultar su cartelera. Suele tener funciones a diario.",
+      "url": "https://www.cinerama.com.pe/cines"
+    },
+    {
       "cine": "CinePlanet Cajamarca Real Plaza",
       "cine_slug": "cp-cajamarca",
       "direccion": "Av. Vía de Evitamiento Norte, Cajamarca",
@@ -1014,27 +1477,6 @@
       "comprar": "https://www.cineplanet.com.pe/cinemas/cp-cajamarca",
       "fuente_cine": "Cineplanet",
       "peliculas": [
-        {
-          "titulo": "Hechizo: Bienvenidos A Hexe",
-          "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-          "genero": "Animación",
-          "clasificacion": "APT",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "14:00",
-                "16:20",
-                "18:40"
-              ]
-            }
-          ],
-          "horarios": [
-            "14:00",
-            "16:20",
-            "18:40"
-          ]
-        },
         {
           "titulo": "La Nueva Focker",
           "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
@@ -1044,77 +1486,12 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "17:40",
                 "22:20"
               ]
             }
           ],
           "horarios": [
-            "17:40",
             "22:20"
-          ]
-        },
-        {
-          "titulo": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-          "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-          "genero": "Acción",
-          "clasificacion": "+14",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "15:40",
-                "18:50",
-                "21:00",
-                "22:00"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:40",
-            "18:50",
-            "21:00",
-            "22:00"
-          ]
-        },
-        {
-          "titulo": "Noche Sin Paz 2",
-          "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
-          "genero": "Acción",
-          "clasificacion": "+14",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "14:10",
-                "19:10",
-                "21:30"
-              ]
-            }
-          ],
-          "horarios": [
-            "14:10",
-            "19:10",
-            "21:30"
-          ]
-        },
-        {
-          "titulo": "Olaya",
-          "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
-          "genero": "Drama",
-          "clasificacion": "+14",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "15:20",
-                "20:00"
-              ]
-            }
-          ],
-          "horarios": [
-            "15:20",
-            "20:00"
           ]
         },
         {
@@ -1126,48 +1503,16 @@
             {
               "formato": "2D REGULAR DOBLADA",
               "horarios": [
-                "16:10",
-                "19:20",
                 "22:30"
               ]
             }
           ],
           "horarios": [
-            "16:10",
-            "19:20",
             "22:30"
-          ]
-        },
-        {
-          "titulo": "Yo Soy Rocky",
-          "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
-          "genero": "Drama",
-          "clasificacion": "+14",
-          "formatos": [
-            {
-              "formato": "2D REGULAR DOBLADA",
-              "horarios": [
-                "16:30"
-              ]
-            }
-          ],
-          "horarios": [
-            "16:30"
           ]
         }
       ],
       "cine_original": "CP Cajamarca"
-    },
-    {
-      "cine": "Cinerama Cajamarca MegaPlaza",
-      "cine_slug": "cinerama-cajamarca-megaplaza-cajamarca-s471",
-      "direccion": "",
-      "peliculas": [],
-      "sin_programacion": true,
-      "nota": "No se pudo consultar su cartelera. Suele tener funciones a diario.",
-      "no_consultado": true,
-      "url": "https://www.cinerama.com.pe/cines",
-      "cine_original": "Cajamarca Megaplaza (Cinerama)"
     }
   ],
   "estado": "ok",
